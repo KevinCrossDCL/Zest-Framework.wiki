@@ -58,10 +58,10 @@ Updates a sprite. See Available Parameters section below for the options.
 
 Example
 ```
-sprBox1 = ZestCreateSprite("size:20,-1;color:231,76,60;offset:center;angle:45;position:50,50")
-sprBox2 = ZestCreateSprite("size:10,-1;color:230,126,34;offset:center")
-sprBox3 = ZestCreateSprite("size:5,-1;color:241,196,15;offset:center")
-sprBox4 = ZestCreateSprite("size:5,-1;color:241,196,15;offset:center")
+sprBox1 as integer : sprBox1 = ZestCreateSprite("size:20,-1;color:231,76,60;offset:center;angle:45;position:50,50")
+sprBox2 as integer : sprBox2 = ZestCreateSprite("size:10,-1;color:230,126,34;offset:center")
+sprBox3 as integer : sprBox3 = ZestCreateSprite("size:5,-1;color:241,196,15;offset:center")
+sprBox4 as integer : sprBox4 = ZestCreateSprite("size:5,-1;color:241,196,15;offset:center")
 ZestPinSpriteToCentreOfSprite(sprBox2, sprBox1, 0, 0)
 ZestPinSpriteToCentreLeftOfSprite(sprBox3, sprBox2, 0, 0)
 ZestPinSpriteToCentreRightOfSprite(sprBox4, sprBox2, 0, 0)
