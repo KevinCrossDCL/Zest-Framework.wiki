@@ -68,10 +68,10 @@ Updates an image button. See Available Parameters section below for the options.
 
 To create an image button
 ```
-imgButton = LoadImage("Button.png")
-imgButtonHovered = LoadImage("Button-Hovered.png")
+imgButton as integer : imgButton = LoadImage("Button.png")
+imgButtonHovered as integer : imgButtonHovered = LoadImage("Button-Hovered.png")
 
-button = ZestCreateImageButton("hoveredImage:" + imgButtonHovered + ";image:" + imgButton + ";position:150,150;size:250,-1")
+button as integer : button = ZestCreateImageButton("hoveredImage:" + imgButtonHovered + ";image:" + imgButton + ";position:150,150;size:250,-1")
 ```
 
 To update an existing button
@@ -88,10 +88,10 @@ endif
 
 Example
 ```
-imgButton = LoadImage("Button.png")
-imgButtonHovered = LoadImage("Button-Hovered.png")
+imgButton as integer : imgButton = LoadImage("Button.png")
+imgButtonHovered as integer : imgButtonHovered = LoadImage("Button-Hovered.png")
 
-button = ZestCreateImageButton("hoveredImage:" + imgButtonHovered + ";image:" + imgButton + ";position:150,150;size:250,-1")
+button as integer : button = ZestCreateImageButton("hoveredImage:" + imgButtonHovered + ";image:" + imgButton + ";position:150,150;size:250,-1")
 
 do
     if (ZestGetImageButtonReleased(button))
