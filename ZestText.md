@@ -70,16 +70,12 @@ Will wrap text to the desired width.
 | x | The x position where the text should be placed. |
 | y | The y position where the text should be placed. |
 
-
-
-
-
 ## Example Code
 
 Example
 ```
-sprBox = ZestsCreateSprite("size:50,20;color:44,62,80;offset:center;position:50,50")
-txtSeconds = ZestCreateText("string:Seconds Running[colon];size:8;color:241,196,15;alignment:center")
+sprBox as integer : sprBox = ZestsCreateSprite("size:50,20;color:44,62,80;offset:center;position:50,50")
+txtSeconds as integer : txtSeconds = ZestCreateText("string:Seconds Running[colon];size:8;color:241,196,15;alignment:center")
 ZestPinTextToCentreOfSprite(txtName, sprBox, 0, 0)
 
 do
@@ -91,7 +87,7 @@ loop
 
 Example of ZestWrapText()
 ```
-txtLoremIpsum = ZestCreateText("string:" + ZestWrapText("Lorem ipsum dolor sit amet, consectetur adipiscing elit. Proin tortor arcu, interdum ac interdum eget, feugiat sed odio. Proin eu risus bibendum, varius turpis nec, euismod odio. Aliquam vel tortor erat. In hac habitasse platea dictumst. Ut in eros ut erat scelerisque sodales a eu diam. Ut sit amet libero dui. Morbi faucibus magna vel tortor porttitor, quis porta augue venenatis.", 3, 50) + ";size:3")
+txtLoremIpsum as integer : txtLoremIpsum = ZestCreateText("string:" + ZestWrapText("Lorem ipsum dolor sit amet, consectetur adipiscing elit. Proin tortor arcu, interdum ac interdum eget, feugiat sed odio. Proin eu risus bibendum, varius turpis nec, euismod odio. Aliquam vel tortor erat. In hac habitasse platea dictumst. Ut in eros ut erat scelerisque sodales a eu diam. Ut sit amet libero dui. Morbi faucibus magna vel tortor porttitor, quis porta augue venenatis.", 3, 50) + ";size:3")
 
 do
 
