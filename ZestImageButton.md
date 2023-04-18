@@ -42,7 +42,7 @@ Returns image button Y offset position.
 ### ZestImageButtonListener(zestImageButtonID as integer)
 Listens for touches on an image button.
 
-### ZestUpdateImageButton(zestImageButtonID as integer)
+### ZestUpdateImageButton(zestImageButtonID as integer, zestWidgetParameters as string)
 Updates an image button. See Available Parameters section below for the options.
 
 ## Available Parameters (all optional)
