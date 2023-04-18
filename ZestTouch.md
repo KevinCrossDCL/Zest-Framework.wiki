@@ -33,7 +33,7 @@ do
         print("Touching box")
     endif
     if (ZestGetSpriteReleased() = box)
-        print("Released box")
+        Message("Released box")
     endif
 
     ZestSync()
