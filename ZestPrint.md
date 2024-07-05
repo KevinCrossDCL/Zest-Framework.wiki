@@ -12,11 +12,11 @@ Displays the print lines on the screen. This function call has been added to Zes
 ## Available Parameters (all optional)
 | Parameter | Description |
 | :--- |:---|
-| anchor | The position on the screen to anchor the print lines. Accepts the values topLeft (default), topRight, bottomLeft, bottomRight. Anchor can only be used in ZestUpdatePrintDefaults() |
 | backgroundColor | The colour of the text background. Accepts RGB values, and RGBA values (comma delimited) Also accepts MakeColor() value/id, and hex color codes. |
 | bold | If the text is bold. Accepts the values true, false, 0, and 1. |
 | font | The font to apply to the text. Requires a LoadFont() value/id. |
 | padding | The x and y padding to go around the text, comma delimited. |
+| printAnchor | The position on the screen to anchor the print lines. Accepts the values topLeft (default), topRight, bottomLeft, bottomRight. printAnchor can only be used in ZestUpdatePrintDefaults() |
 | textColor | The colour of the text. Accepts RGB values, and RGBA values (comma delimited) Also accepts MakeColor() value/id, and hex color codes. |
 | textSize | The size of the text. Accepts decimals. |
 
